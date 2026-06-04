@@ -20,7 +20,7 @@ def web_search(query : str)->str:
     return "\n----\n".join(out)
 
 @tool
-def web_scrape(url : str)->str:
+def scrape_url(url : str)->str:
     """Scrape the content of a web page and return the text."""
     try:
         response = requests.get(url, timeout=10, headers={'User-Agent': 'Mozilla/5.0'})
